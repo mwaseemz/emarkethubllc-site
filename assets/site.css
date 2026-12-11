@@ -80,7 +80,8 @@ section{scroll-margin-top:84px}
 .endorse-id p{margin:0;color:var(--ink-2);font-weight:600;font-size:1.02rem}
 .badges{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;list-style:none;padding:0;margin:0}
 .badge{flex:1 1 170px;max-width:205px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:18px 14px 14px;background:#fff;min-height:132px}
-.badge img{max-height:60px;width:auto;max-width:100%;object-fit:contain}
+.badge img{height:auto;max-width:100%;display:block}
+.badge .logo{height:56px;display:flex;align-items:center;justify-content:center}
 .badge span{font-size:.78rem;font-weight:700;color:var(--muted);text-align:center;letter-spacing:.02em}
 .fine{font-size:.82rem;color:var(--muted);margin:18px 0 0}
 
@@ -190,7 +191,6 @@ section{scroll-margin-top:84px}
   .why-item{padding:22px}
   .badges{gap:10px}
   .badge{flex:0 1 calc(50% - 5px);min-height:112px;padding:14px 10px 12px}
-  .badge img{max-height:48px}
   .card{padding:24px}
   .btn-call{width:100%}
   .cta-row .btn-ghost{width:100%}
